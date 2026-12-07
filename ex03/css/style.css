@@ -1,1 +1,107 @@
+ body {
+            margin: 0;
+            padding: 20px;
 
+    
+            background: linear-gradient(
+                180deg,
+                #7ec8e3,
+                #0a5c8a
+            );
+
+            min-height: 100vh;
+
+            box-sizing: border-box;
+        }
+
+        
+        .bai-viet {
+            width: 820px;
+            max-width: 100%;
+            margin: 0 auto;
+
+            background: rgba(255, 255, 255, 0.95);
+
+            border-radius: 10px;
+            padding: 28px;
+
+           
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+
+            box-sizing: border-box;
+        }
+
+        
+        h1 {
+            text-align: center;
+            color: #0b3d5c;
+            font-size: 28px;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        
+        .sapo {
+            background: #0b3d5c;
+            color: #ffffff;
+
+            font-style: italic;
+
+            padding: 14px 18px;
+            border-radius: 6px;
+
+            line-height: 1.6;
+        }
+
+        .than-bai {
+            text-align: justify;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+    
+        .than-bai::first-letter {
+            float: left;
+
+            font-size: 3rem;
+            font-weight: bold;
+            color: #0b3d5c;
+
+            line-height: 0.85;
+
+            padding: 0.1rem 0.4rem 0 0;
+        }
+
+      
+        .anh-ha-long {
+            float: right;
+
+            width: 35%;
+            height: 155px;
+
+            object-fit: cover;
+
+            margin: 0 0 10px 12px;
+
+            border-radius: 8px;
+        }
+
+        
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .bai-viet {
+                padding: 18px;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+
+            .anh-ha-long {
+                width: 45%;
+                height: 120px;
+            }
+        }
