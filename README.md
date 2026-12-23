@@ -14,6 +14,7 @@ Repository này lưu trữ các bài tập thực hành môn Thiết kế Web s�
 ├── ex08/       # Bài 08: Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?"
 ├── ex09/       # Bài 09: Trang Hồ sơ cá nhân trực tuyến (CV Online)
 └── ex10/       # Bài 10: Trang Biểu mẫu liên hệ khách hàng (HTML5 Form)`text
+└── ex10/       # Bài 11: Thư viện ảnh danh thắng Việt Nam (figure / figcaption)
 
 ```
 
