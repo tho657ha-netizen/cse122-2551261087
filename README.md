@@ -29,6 +29,13 @@ Repository này lưu trữ các bài tập thực hành môn Thiết kế Web s�
 ├── ex22/       # Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
 ├── ex23/       # Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
 └── ex24/       # Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
+├── ex25/       # Bài 25: Trang du lịch với Navbar & Grid
+├── ex26/       # Bài 26: Form đăng ký CLB Lập trình Web với Bootstrap
+├── ex27/       # Bài 27: Trang sản phẩm du lịch với Card, Modal & Accordion
+├── ex28/       # Bài 28: Trình chiếu ảnh Carousel & Tabs
+├── ex29/       # Bài 29: Bảng dữ liệu sinh viên & Phân trang
+└── ex30/       # Bài 30: Bảng điều khiển quản trị Admin Dashboard
+
 
 ```
 
